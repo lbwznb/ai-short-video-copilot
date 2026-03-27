@@ -1,0 +1,11 @@
+# ── 核心依赖 ──────────────────────────────────────────────────────────────────
+pydantic>=2.0.0
+streamlit>=1.36.0            # Phase 2: Web UI 控制台（>=1.36 for st.navigation）
+Pillow>=10.0.0               # Step 4: 网格分镜 PIL 像素切割
+
+# ── 可选：LLM 集成（按需 pip install） ────────────────────────────────────────
+# openai>=1.0.0             # OpenAIProvider / DeepSeek / Kimi / 智谱 / 通义千问（OpenAI-compatible）
+# anthropic>=0.25.0         # AnthropicProvider（claude-sonnet-4-6）
+
+# ── 预留：MCP 协议扩展 ────────────────────────────────────────────────────────
+# mcp>=1.0.0                # Model Context Protocol SDK（未来 Tool 集成）
